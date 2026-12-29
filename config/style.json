@@ -1,0 +1,36 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "totalFrames": 1079,
+  "travelEndFrame": 887,
+  "lightingMode": "webgl",
+  "previewLightingMode": "off",
+  "layers": {
+    "background": true,
+    "panels": true,
+    "thread": true,
+    "lighting": true,
+    "captions": true,
+    "constellation": true,
+    "atlas": true,
+    "phase2Lift": true,
+    "debugHud": false
+  },
+  "orbit": {
+    "startFrame": 674,
+    "slots": 41,
+    "angularSpeed": 0.012,
+    "handoffFrames": 213,
+    "rx": 261,
+    "ry": 115,
+    "cx": 640,
+    "cy": 396
+  },
+  "phase2Lift": {
+    "startFrame": 674,
+    "endFrame": 838,
+    "strength": 10,
+    "power": 1.25
+  }
+}

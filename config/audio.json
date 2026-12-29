@@ -1,0 +1,91 @@
+{
+  "duration": 44.958333333,
+  "sampleRate": 48000,
+  "channels": 2,
+  "music": {
+    "path": "assets/audio/tail.wav",
+    "duration": 38.537333,
+    "trimStart": 0.05,
+    "duckDepth": 0.58,
+    "duckWindows": [
+      { "start": 6.15, "end": 10.45, "attack": 0.18, "release": 0.45 },
+      { "start": 15.40, "end": 20.20, "attack": 0.22, "release": 0.45 },
+      { "start": 22.15, "end": 26.45, "attack": 0.20, "release": 0.45 },
+      { "start": 35.80, "end": 37.40, "attack": 0.25, "release": 0.50 }
+    ]
+  },
+  "outputs": {
+    "dialogueTrack": "assets/audio/dialogue.wav",
+    "ambientTrack": "assets/audio/ambient.wav",
+    "mixPreview": "assets/audio/mix_preview.wav",
+    "clipDir": "assets/audio/dialogue",
+    "ambientDir": "assets/audio/ambient"
+  },
+  "ambient": [
+    {
+      "id": "01_incompleteness_coast",
+      "film": "Incompleteness",
+      "source": "../assets/_voice/incompleteness_part1_ambient.wav",
+      "trimStart": 14.20,
+      "trimDuration": 10.85,
+      "at": 34.10,
+      "fadeIn": 1.60,
+      "fadeOut": 4.40,
+      "gain": 1.72
+    }
+  ],
+  "lines": [
+    {
+      "id": "01_dave_markers",
+      "speaker": "Dave",
+      "film": "The Expansion",
+      "text": "We aren't just objects, Frank. We're markers. Coordinate points.",
+      "source": "../assets/_voice/the_expansion_dialogue.wav",
+      "trimStart": 15.28,
+      "trimDuration": 3.84,
+      "at": 6.35,
+      "fadeIn": 0.03,
+      "fadeOut": 0.14,
+      "gain": 1.122
+    },
+    {
+      "id": "02_mark_formula",
+      "speaker": "Mark",
+      "film": "Incompleteness",
+      "text": "Without a formula, I can't tell if it's honest... or just noise.",
+      "source": "../assets/_voice/incompleteness_part2_dialogue.wav",
+      "trimStart": 16.84,
+      "trimDuration": 4.38,
+      "at": 15.60,
+      "fadeIn": 0.03,
+      "fadeOut": 0.16,
+      "gain": 1.000
+    },
+    {
+      "id": "03_robert_frequency",
+      "speaker": "Robert",
+      "film": "Frequency Over Force",
+      "text": "You don't force agreement, Mark. You just hold the frequency.",
+      "source": "../assets/_voice/frequency_over_vorce_part2_dialogue.wav",
+      "trimStart": 23.30,
+      "trimDuration": 3.58,
+      "at": 22.60,
+      "fadeIn": 0.03,
+      "fadeOut": 0.16,
+      "gain": 1.514
+    },
+    {
+      "id": "04_mark_unresolved",
+      "speaker": "Mark",
+      "film": "The Unresolved Variable",
+      "text": "Sometimes you need the noise of the dirt to hear the signal of the universe.",
+      "source": "../assets/_voice/the_unresolved_variable_dialogue.wav",
+      "trimStart": 18.56,
+      "trimDuration": 3.38,
+      "at": 36.45,
+      "fadeIn": 0.03,
+      "fadeOut": 0.08,
+      "gain": 1.023
+    }
+  ]
+}
